@@ -1,0 +1,34 @@
+# Secrets / keys
+.env
+.env.*
+!.env.template
+vault.json
+keys/
+*.key
+*.pem
+.vault/
+
+# Runtime data
+*.db
+*.db-journal
+logs/
+*.log
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Credentials (real values, never commit)
+*.env
+neo4j_config.env
+*_config.env
+
+# AI session transcripts (may contain pasted credentials)
+vai_output_*.json

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "name": "Poncho-Villa",
+    "path": "/storage/emulated/0/RootBase/Poncho-Villa",
+    "languages": {
+      "python": 3
+    },
+    "entrypoints": [
+      "meatwatch.py"
+    ],
+    "package_json": false,
+    "requirements": 0,
+    "readme_excerpt": "# PANCHO VILLA + MEATWATCH\n\nOrchestration layer for ShipWrekD OS. One prompt in, parallel agents executing surgically.\n\n## What it is",
+    "last_modified": "2026-06-22T04:09:45.218504"
+  },
+  "runbook": {
+    "commands": [
+      "python meatwatch.py"
+    ],
+    "env": [],
+    "notes": []
+  },
+  "bard_note": "Can't tell what this does \u2014 it's a mystery wrapped in a folder. (Bardildo: harsh truth incoming)"
+}
