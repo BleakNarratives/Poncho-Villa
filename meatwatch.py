@@ -1,11 +1,9 @@
-"""
-[DNA_TAG]
-ORIGIN: Moto4_A9
-PILLAR: valet_concierge
-PATH: meatwatch.py
-LAST_SYNC: 2026-08-02T01:12:54Z
-[/DNA_TAG]
-"""
+# [DNA_TAG]
+# ORIGIN: Moto4_A9
+# PILLAR: valet_concierge
+# PATH: meatwatch.py
+# LAST_SYNC: 2026-08-02T01:12:54Z
+# [/DNA_TAG]
 """
 MEATWATCH -- constraint parser and conditional agent dispatcher for Pancho Villa.
 
